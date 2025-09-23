@@ -1,0 +1,23 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="ReportWithParameters" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cb585226-98c1-45c8-a257-63040460c185">
+	<parameter name="studentName" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="43fbe847-2f4d-493f-ab92-da7f3cfda552" x="0" y="0" width="555" height="79" forecolor="#CC3E3B" fontSize="25.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[This is my first report with parameters]]></text>
+		</element>
+	</title>
+	<pageHeader height="49" splitType="Stretch">
+		<element kind="textField" uuid="5aa8e1d1-abfd-492f-977b-92daa7f3d9dc" x="0" y="19" width="240" height="30" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{studentName}]]></expression>
+		</element>
+	</pageHeader>
+	<columnHeader height="61" splitType="Stretch"/>
+	<detail>
+		<band height="125" splitType="Stretch"/>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

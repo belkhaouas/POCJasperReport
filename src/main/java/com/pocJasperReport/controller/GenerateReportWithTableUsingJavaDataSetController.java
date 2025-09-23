@@ -1,6 +1,5 @@
 package com.pocJasperReport.controller;
 
-import java.awt.*;
 import java.util.*;
 import java.util.List;
 
@@ -9,7 +8,6 @@ import com.pocJasperReport.dto.Student;
 import com.pocJasperReport.dto.Subject;
 
 import net.sf.jasperreports.engine.*;
-import net.sf.jasperreports.engine.base.JRBaseTextField;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -22,14 +20,14 @@ import org.springframework.web.bind.annotation.RestController;
 import net.sf.jasperreports.engine.data.JRBeanCollectionDataSource;
 
 @RestController
-@RequestMapping("/api/student")
-public class StudentController {
+@RequestMapping("/api")
+public class GenerateReportWithTableUsingJavaDataSetController {
 
 	@GetMapping("/report")
 	public ResponseEntity<byte[]> getReport() {
 
 		try {
-			String filePath = ResourceUtils.getFile("classpath:reports/Student.jrxml").getAbsolutePath();
+			String filePath = ResourceUtils.getFile("classpath:templates/ReportWithTableUsingJavaDataSet.jrxml").getAbsolutePath();
 
 			Subject subject1 = new Subject("Java", 80);
 			Subject subject2 = new Subject("Angular", 70);
@@ -58,8 +56,6 @@ public class StudentController {
 
 			JasperReport report = JasperCompileManager.compileReport(filePath);
 			// Set field properties
-			JRBaseTextField textField = (JRBaseTextField) report.getTitle().getElementByKey("studentName");
-			textField.setForecolor(Color.red);
 
 			JasperPrint print = JasperFillManager.fillReport(report, parameters, chartDataSource);
 
@@ -67,13 +63,12 @@ public class StudentController {
 
 			HttpHeaders headers = new HttpHeaders();
 			headers.setContentType(MediaType.APPLICATION_PDF);
-			headers.setContentDispositionFormData("filename", "student.pdf");
+			headers.setContentDispositionFormData("filename", "ReportWithTableUsingJavaDataSet.pdf");
 
 			return new ResponseEntity<byte[]>(byteArray, headers, HttpStatus.OK);
 
 		} catch(Exception e) {
 			System.out.println("Exception while creating report");
-			e.printStackTrace();
 			return new ResponseEntity<byte[]>(HttpStatus.INTERNAL_SERVER_ERROR);
 
 		}
@@ -84,36 +79,37 @@ public class StudentController {
 		
 		JasperReport report;
 		try {
-			String filePath = ResourceUtils.getFile("classpath:reports/SubReport.jrxml").getAbsolutePath();
+			String filePath = ResourceUtils.getFile("classpath:templates/SubReport.jrxml").getAbsolutePath();
 			report = JasperCompileManager.compileReport(filePath);
 			return report;
 		} catch (Exception e) {
-			e.printStackTrace();
 			return null;
 		}
 	}
 	
 	public static JRBeanCollectionDataSource getSubDataSource () {
-		Student student1 = new Student(1L, "Sarra", "Belkhaouas", "Street 1",
-				"city 1");
-		Student student2 = new Student(2L, "Sourabh", "Mane", "Street 2",
-				"city 2");
+		Student student1 = new Student(3L, "Imed", "Ben Yahia", "Street 3",
+				"city 3");
+		Student student2 = new Student(4L, "Aloui", "Khalil", "Street 4",
+				"city 4");
 
 		List<Student> list = new ArrayList<Student>();
 		list.add(student1);
 		list.add(student2);
 		
 		JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(list);
-		JRDataSource
 		return dataSource;
 	}
 	
 	public static Map<String, Object> getSubParameters () {
 		Map<String, Object> parameters = new HashMap<String, Object>();
-		parameters.put("studentLastName", "Belkhaouas");
+		parameters.put("projectName", "Mobilion Reporting");
 
-		ClassRoom classRoom = new ClassRoom("Medium","Room number 3");
-		parameters.put("classRoom", classRoom);
+	/*	If you want to pass one object you need to wrap it in a one element collection
+	ClassRoom classRoom = new ClassRoom("Grade 1", "Room A");
+	JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(Collections.singletonList(classRoom));
+	parameters.put("classRoom", classRoom); => this instruction is not possible
+	*/
 		return parameters;
 	}
 	

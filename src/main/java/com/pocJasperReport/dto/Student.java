@@ -14,5 +14,13 @@ public class Student {
 	private String lastName;
 	private String street;
 	private String city;
+	private Double result;
 
+	public Student(long id, String firstName, String street, String lastName, String city) {
+		this.id = id;
+		this.firstName = firstName;
+		this.street = street;
+		this.lastName = lastName;
+		this.city = city;
+	}
 }

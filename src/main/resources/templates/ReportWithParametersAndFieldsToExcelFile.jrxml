@@ -1,0 +1,63 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="ReportWithParametersAndFieldsToExcelFile" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cb585226-98c1-45c8-a257-63040460c185">
+	<property name="com.jaspersoft.studio.report.description" value=""/>
+	<parameter name="studentName" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="id" class="java.lang.Long"/>
+	<field name="firstName" class="java.lang.String"/>
+	<field name="lastName" class="java.lang.String"/>
+	<field name="street" class="java.lang.String"/>
+	<field name="city" class="java.lang.String"/>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="43fbe847-2f4d-493f-ab92-da7f3cfda552" x="0" y="0" width="555" height="79" forecolor="#CC3E3B" fontSize="25.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[This is my fifth report ]]></text>
+		</element>
+	</title>
+	<pageHeader height="49" splitType="Stretch">
+		<element kind="textField" uuid="5aa8e1d1-abfd-492f-977b-92daa7f3d9dc" x="0" y="19" width="240" height="30" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{studentName}]]></expression>
+		</element>
+	</pageHeader>
+	<columnHeader height="136" splitType="Stretch">
+		<element kind="staticText" uuid="37e650c0-4889-4e76-be67-136eb12aaaae" x="0" y="100" width="111" height="36" forecolor="#000000" backcolor="#FFFFFF" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="f4fb0920-abf0-4bc0-8c4f-7cabe7b53f23" x="111" y="100" width="111" height="36" forecolor="#000000" backcolor="#FFFFFF" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[First Name]]></text>
+		</element>
+		<element kind="staticText" uuid="d1b4f9f5-e4e6-4719-a445-4c734c9f813c" x="222" y="100" width="111" height="36" forecolor="#000000" backcolor="#FFFFFF" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Last Name]]></text>
+		</element>
+		<element kind="staticText" uuid="5ef4f92d-cb81-47d4-8553-ccfe8eb23862" x="333" y="100" width="111" height="36" forecolor="#000000" backcolor="#FFFFFF" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Street]]></text>
+		</element>
+		<element kind="staticText" uuid="dee52ec5-2396-4e8f-8d01-b2282e46ef30" x="444" y="100" width="111" height="36" forecolor="#000000" backcolor="#FFFFFF" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[City]]></text>
+		</element>
+		<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+	</columnHeader>
+	<detail>
+		<band height="41" splitType="Stretch">
+			<element kind="textField" uuid="bdc89142-ef43-4158-8b1f-902ca0ef4f54" x="0" y="0" width="111" height="41" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{id}]]></expression>
+			</element>
+			<element kind="textField" uuid="b7ea3905-6afc-4e8f-b5e4-e08ac873486e" x="111" y="0" width="111" height="41" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{firstName}]]></expression>
+			</element>
+			<element kind="textField" uuid="5aedeead-c9f1-4dd6-a393-9538f747b0cb" x="222" y="0" width="111" height="41" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{lastName}]]></expression>
+			</element>
+			<element kind="textField" uuid="fb67c7a9-f8aa-47c5-accc-14f039af6ddc" x="333" y="0" width="111" height="41" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{street}]]></expression>
+			</element>
+			<element kind="textField" uuid="1c17b990-d0e5-4a1d-961e-b79c182e95ec" x="444" y="0" width="111" height="41" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{city}]]></expression>
+			</element>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.HorizontalRowLayout"/>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
