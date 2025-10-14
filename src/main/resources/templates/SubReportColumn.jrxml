@@ -1,0 +1,118 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="Simple_Blue" language="java" columnCount="1" pageWidth="555" pageHeight="842" orientation="Landscape" columnWidth="555" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="20" uuid="527dcf90-496b-4115-8c90-ba16aa9ed541">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="projectName" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="id" class="java.lang.Long"/>
+	<field name="firstName" class="java.lang.String"/>
+	<field name="lastName" class="java.lang.String"/>
+	<field name="street" class="java.lang.String"/>
+	<field name="city" class="java.lang.String"/>
+	<background/>
+	<title height="72">
+		<element kind="frame" uuid="1d229dea-ea5a-4050-a64f-c0c829c000f2" mode="Opaque" x="0" y="-20" width="555" height="92" backcolor="#006699">
+			<element kind="staticText" uuid="6bdf87c9-650e-4252-8790-3b7c5af7424e" x="20" y="20" width="234" height="43" forecolor="#FFFFFF" fontSize="22.0" bold="true">
+				<text><![CDATA[This is a subreport]]></text>
+			</element>
+			<element kind="textField" uuid="e14f677a-4f85-4228-8cc1-1d4142b60e4c" x="450" y="50" width="100" height="30" forecolor="#FFFFFF">
+				<expression><![CDATA[$P{projectName}]]></expression>
+			</element>
+		</element>
+	</title>
+	<pageHeader height="13"/>
+	<columnHeader height="21">
+		<element kind="line" uuid="b413703c-e1c1-4218-bb1e-9552e932c83e" x="0" y="20" width="555" height="1" forecolor="#666666">
+			<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="8ac347f3-641a-4b3b-b6d9-2bb88bcc3b5e" mode="Opaque" x="0" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[ID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f64aed42-af9a-4657-b638-fcd113824785"/>
+		</element>
+		<element kind="staticText" uuid="4c71db1b-91b6-42d0-8abe-b73e32e91e03" mode="Opaque" x="111" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[FIRSTNAME]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4b841b3e-9015-494e-85c2-0fdcd0d7ebe6"/>
+		</element>
+		<element kind="staticText" uuid="50e2a7cb-c718-46a0-a7a6-5149230362f0" mode="Opaque" x="222" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[LASTNAME]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="89481866-baf6-491e-91a6-10968d6735a3"/>
+		</element>
+		<element kind="staticText" uuid="b6b5e939-8bd8-44f2-b988-616b8207bd29" mode="Opaque" x="333" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[STREET]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="479295ff-2543-422c-87b7-13e0615c0f96"/>
+		</element>
+		<element kind="staticText" uuid="f072ce98-b49b-48c0-b0ed-88d78527933d" mode="Opaque" x="444" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[CITY]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b2bc37aa-6eac-40ca-a562-1ec154a6fc23"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="20">
+			<element kind="line" uuid="bf7705f5-c598-4c24-9129-a69ad084e1fe" positionType="FixRelativeToBottom" x="0" y="19" width="555" height="1"/>
+			<element kind="textField" uuid="a4929200-0004-4ed5-a6c2-a0b568ffbddf" x="0" y="0" width="111" height="20" fontSize="14.0" textAdjust="StretchHeight" hTextAlign="Center">
+				<expression><![CDATA[$F{id}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f64aed42-af9a-4657-b638-fcd113824785"/>
+			</element>
+			<element kind="textField" uuid="a1627586-dba5-4f2a-93da-9e06f76fa07a" x="111" y="0" width="111" height="20" fontSize="14.0" textAdjust="StretchHeight" hTextAlign="Center">
+				<expression><![CDATA[$F{firstName}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4b841b3e-9015-494e-85c2-0fdcd0d7ebe6"/>
+			</element>
+			<element kind="textField" uuid="410db33e-45ff-4e18-8cf0-56b3d478af2a" x="222" y="0" width="111" height="20" fontSize="14.0" textAdjust="StretchHeight" hTextAlign="Center">
+				<expression><![CDATA[$F{lastName}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="89481866-baf6-491e-91a6-10968d6735a3"/>
+			</element>
+			<element kind="textField" uuid="39bcdcfa-c1a6-4c48-8ae3-c434efb9c2c0" x="333" y="0" width="111" height="20" fontSize="14.0" textAdjust="StretchHeight" hTextAlign="Center">
+				<expression><![CDATA[$F{street}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="479295ff-2543-422c-87b7-13e0615c0f96"/>
+			</element>
+			<element kind="textField" uuid="bc8851ec-8767-4331-82a8-3ed799f1d53a" x="444" y="0" width="111" height="20" fontSize="14.0" textAdjust="StretchHeight" hTextAlign="Center">
+				<expression><![CDATA[$F{city}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b2bc37aa-6eac-40ca-a562-1ec154a6fc23"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="20">
+		<element kind="staticText" uuid="0aa0da2b-d7f6-4c4a-a402-25795166d31a" mode="Opaque" x="0" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[ID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f64aed42-af9a-4657-b638-fcd113824785"/>
+		</element>
+		<element kind="staticText" uuid="4bf11f98-18e0-4144-92d8-1ea12bd2d339" mode="Opaque" x="111" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[FIRSTNAME]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4b841b3e-9015-494e-85c2-0fdcd0d7ebe6"/>
+		</element>
+		<element kind="staticText" uuid="199971cb-bf5c-48bf-86df-4bd66e46c6db" mode="Opaque" x="222" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[LASTNAME]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="89481866-baf6-491e-91a6-10968d6735a3"/>
+		</element>
+		<element kind="staticText" uuid="cf0e181d-5b96-4dda-aa1f-c71b395a20fe" mode="Opaque" x="333" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[STREET]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="479295ff-2543-422c-87b7-13e0615c0f96"/>
+		</element>
+		<element kind="staticText" uuid="9c690634-2561-455e-ba04-95602ef05da0" mode="Opaque" x="444" y="0" width="111" height="20" forecolor="#006699" backcolor="#E6E6E6" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[CITY]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b2bc37aa-6eac-40ca-a562-1ec154a6fc23"/>
+		</element>
+	</columnFooter>
+	<pageFooter height="17">
+		<element kind="textField" uuid="39361ab2-c763-4d3e-920f-c1574bbbaf4e" mode="Opaque" x="0" y="4" width="515" height="13" backcolor="#E6E6E6" hTextAlign="Right">
+			<expression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></expression>
+		</element>
+		<element kind="textField" uuid="1770c783-0a56-4f47-a0c3-af01f82d4109" mode="Opaque" x="515" y="4" width="40" height="13" backcolor="#E6E6E6" evaluationTime="Report">
+			<expression><![CDATA[" " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="textField" uuid="b978a1dd-08d4-41ed-8c95-bec1f486419f" x="0" y="4" width="100" height="13" pattern="EEEEE dd MMMMM yyyy">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+	</pageFooter>
+	<summary/>
+</jasperReport>
