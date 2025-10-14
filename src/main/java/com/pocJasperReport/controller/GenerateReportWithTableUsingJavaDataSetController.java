@@ -1,5 +1,6 @@
 package com.pocJasperReport.controller;
 
+import java.awt.*;
 import java.util.*;
 import java.util.List;
 
@@ -7,7 +8,9 @@ import com.pocJasperReport.dto.ClassRoom;
 import com.pocJasperReport.dto.Student;
 import com.pocJasperReport.dto.Subject;
 
+import net.sf.jasperreports.components.table.StandardTable;
 import net.sf.jasperreports.engine.*;
+import net.sf.jasperreports.engine.base.JRBaseTextField;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -68,7 +71,7 @@ public class GenerateReportWithTableUsingJavaDataSetController {
 			return new ResponseEntity<byte[]>(byteArray, headers, HttpStatus.OK);
 
 		} catch(Exception e) {
-			System.out.println("Exception while creating report");
+			System.out.println("Exception while creating report"+ e.getMessage());
 			return new ResponseEntity<byte[]>(HttpStatus.INTERNAL_SERVER_ERROR);
 
 		}

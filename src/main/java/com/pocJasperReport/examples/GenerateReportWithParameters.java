@@ -30,6 +30,7 @@ public class GenerateReportWithParameters {
             // use map for parameter ( string for key & object for the value )
             Map<String ,Object> parameters = new HashMap<String,Object>();
             parameters.put("studentName","Sarra");
+            parameters.put("lastName","Belkhaouas");
 
             //Build & export report in PDF format
             //1/Compile the jrxml file to using the class JasperCompileManager(filePath);
